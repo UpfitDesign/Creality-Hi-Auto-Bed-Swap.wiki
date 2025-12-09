@@ -2,7 +2,13 @@
 
  This will allow for easy removal of the line together with printed objects. It is much better as many times you just forget to remove this small line.
 
-`Edit printer preset -> Machine G-Code -> Machine start G-code`
+`Edit printer preset`
+
+![Edit printer preset](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/pictures/screenshots/printersettings.png?raw=true)
+
+Then go to: `Machine G-Code -> Machine start G-code`
+
+![Edit printer preset -> Machine G-Code -> Machine start G-code](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/pictures/screenshots/machinestartgcode.png?raw=true)
 
 Comment out these lines with ; at the beginning of each line:
 
@@ -16,7 +22,4 @@ Comment out these lines with ; at the beginning of each line:
 ;G1 X0 Y0 E9 F{filament_max_volumetric_speed[initial_extruder]/0.3*60}  
 ;G1 X150 Y0 E9 F{filament_max_volumetric_speed[initial_extruder]/0.3*60}
 
-![Edit printer preset -> Machine G-Code -> Machine start G-code](pictures/screenshots/machinestartgcode.png)
-
-
-
+Save preset with new name -> Hi 0.4 Plate change
