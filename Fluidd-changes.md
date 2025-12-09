@@ -45,15 +45,23 @@ When you click on it, file should open and look like this:
 
 <img width="1078" height="1154" alt="img-2025-12-09-12-26-42" src="https://github.com/user-attachments/assets/7108e11b-9ab3-4c4c-a0d3-64361090266b" /><br/><br/>
 
+> [!CAUTION]
+> Be careful to not change anything else in this file!
+
+
 Scroll down to the end of the file and add custom gcode macros for bed change.  
-Copy and paste text below:
+Open this link, copy and paste text:
 
 [gcode_macro.cfg](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/23273ccc6b6e7854159dfa8d4d227cc83dd60898/gcode_macro.cfg) <- right click and open in new tab
 
 
 <img width="1080" height="1920" alt="img-2025-12-09-12-30-12" src="https://github.com/user-attachments/assets/f3a59e9d-c0c8-4277-9d56-9c26144f4d51" /><br/><br/>
 
-Save the file and restart your printer by turning off power to it. Klipper firmware restart is not reliable due to changes made by Creality. You must power cycle your printer!
+Save the file and restart your printer by turning off power to it. Klipper firmware restart is not reliable due to changes made by Creality. 
+
+
+> [!CAUTION]
+> You must power cycle your printer!
 
 
 
