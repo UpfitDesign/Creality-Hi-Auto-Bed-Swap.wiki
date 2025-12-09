@@ -66,4 +66,4 @@ M84
 Save changes to slicing profile -> Hi 0.4 Plate change
 
 > [!IMPORTANT]
-> You still need to add custom macros to each printer you want to use.
+> You still need to add [custom gcode macros](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/wiki/Fluidd-changes#add-custom-gcode-macros) to each printer you want to use.
