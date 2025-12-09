@@ -1,4 +1,4 @@
-### Find IP of your printer.
+## Find IP of your printer.
 
 We need to find local IP of your printer. There are several ways to do it.
 
