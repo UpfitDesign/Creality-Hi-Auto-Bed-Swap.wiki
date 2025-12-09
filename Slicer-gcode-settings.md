@@ -42,3 +42,5 @@ Your sliced file now includes skirt line (thin green line) around objets.
 <br/><br/>
 
 These changes to slicer allow for smooth operation. I highly recommend them!
+
+### Printer commands for automatic unloading and loading build plate at the end of a print job.
