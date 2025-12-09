@@ -1,6 +1,6 @@
-### Disable square purge line at the start of the print and replace it with skirt around object. (Recommended)
+### Disable purge line
 
- This will allow for easy removal of the line together with printed objects. It is much better as many times you just forget to remove this small line.
+ Disable purge line at the start of the print and replace it with skirt around object. This will allow for easy removal of the line together with printed objects. It is much better as many times you just forget to remove this small line.
 
 `Edit printer preset`
 
