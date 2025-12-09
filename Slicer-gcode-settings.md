@@ -23,3 +23,22 @@ Comment out these lines with ; at the beginning of each line:
 ;G1 X150 Y0 E9 F{filament_max_volumetric_speed[initial_extruder]/0.3*60}
 
 Save preset with new name -> Hi 0.4 Plate change
+
+Your new preset should be selected
+
+<img width="592" height="325" alt="img-2025-12-09-11-24-05" src="https://github.com/user-attachments/assets/3cebc27a-dc08-4887-ab31-02fcc1397b87" />
+
+When you slice file always add skirt around object. This way printer will purge thin line to build up pressure inside nozzle.
+
+<img width="712" height="461" alt="img-2025-12-09-11-26-52" src="https://github.com/user-attachments/assets/c470f600-ff09-4415-8608-7ae580ccf8f0" />
+
+You can save new changes to slicing profile.
+
+<img width="646" height="256" alt="img-2025-12-09-11-30-56" src="https://github.com/user-attachments/assets/f03ac5a1-c388-48bb-b82b-40e1e5a1f3f8" />
+
+Your sliced file now includes skirt line (thin green line) around objets.
+
+<img width="818" height="506" alt="img-2025-12-09-11-28-21" src="https://github.com/user-attachments/assets/27cf3892-689e-48fb-b01f-6e9965c01a54" />  
+<br/><br/>
+
+These changes to slicer allow for smooth operation. I highly recommend them!
