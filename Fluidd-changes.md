@@ -63,5 +63,56 @@ Save the file and restart your printer by turning off power to it. Klipper firmw
 > [!CAUTION]
 > You must power cycle your printer!
 
+## Add macros to interface.
+
+Now we can add shortcuts to macros for easy use. You can type `PLATE_UNLOAD` or `PLATE_LOAD` in `Console`, but if you follow along you will be able to start the sequence with single click of the mouse.
+
+<img width="1079" height="1044" alt="img-2025-12-09-12-52-06" src="https://github.com/user-attachments/assets/c2dde5a9-290e-469b-86fe-2467816a03eb" /><br/><br/>
+
+Go to: `Settings -> Macros`
+
+<img width="1079" height="602" alt="img-2025-12-09-12-54-40" src="https://github.com/user-attachments/assets/ad43c773-cdff-483a-ab23-e55a18a1609e" /><br/><br/>
+
+Click on `+ ADD CATEGORY` and add name. I use "Upfit"
+
+<img width="528" height="421" alt="img-2025-12-09-12-56-36" src="https://github.com/user-attachments/assets/df5e6285-d783-4868-8ade-b30ad0c4b8d9" /><br/><br/>
+
+You should have to categories now:
+
+<img width="1079" height="406" alt="img-2025-12-09-12-57-34" src="https://github.com/user-attachments/assets/1fe5c0f2-f8b6-4b31-a2a5-14783af09143" /><br/><br/>
+
+Click on `Uncategorized` and in the search bar type `plate`
+
+<img width="1079" height="380" alt="img-2025-12-09-12-59-03" src="https://github.com/user-attachments/assets/efdef3b3-c73b-47d8-bc15-8dc19908bbef" /><br/><br/>
+
+It should filter out other macros and leave only newly created by us.
+
+<img width="1079" height="408" alt="img-2025-12-09-12-59-57" src="https://github.com/user-attachments/assets/ff67398d-ef12-4a65-9da9-109aed71ec8a" /><br/><br/>
+
+For each macro edit `Category` to `Upfit` and Enable `Disabled when printing` as follow:
+
+<img width="580" height="499" alt="img-2025-12-09-13-01-43" src="https://github.com/user-attachments/assets/44bd9bc4-1c06-4f2d-9588-5bfd66f30309" /><br/><br/>
+
+Now macros will disappear from `Uncategorized` category and shows under `Upfit`.  
+<img width="1079" height="297" alt="img-2025-12-09-13-04-05" src="https://github.com/user-attachments/assets/5821166e-6047-48d0-a3a3-a854a8f84b7e" /><br/><br/>
+
+Go back to home menu of Fluidd and you should see shortcuts to macros in `Macros` menu, just under `Tool` panel.
+
+<img width="1080" height="1920" alt="img-2025-12-09-13-05-58" src="https://github.com/user-attachments/assets/00848981-a0dc-4829-a982-7276b175dc07" /><br/><br/>
+
+Now when you click on the macro printer will start the sequence.
+
+All done!
+
+> [!TIP]
+> Printer needs to home first before macro can be executed. Otherwise you will see error.
+
+<img width="845" height="198" alt="img-2025-12-09-13-12-17" src="https://github.com/user-attachments/assets/b5989c18-1c72-4fda-9ef6-1bbb0de69b91" /><br/><br/>
+
+Just press `Home Z` from `Tool` panel. Once printer home, it will keep it's coordinates and macros will work.
+
+<img width="319" height="246" alt="image" src="https://github.com/user-attachments/assets/f5496a4a-d1cf-4546-83dc-550c015830ca" />
+
+
 
 
