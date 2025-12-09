@@ -10,7 +10,7 @@ Then go to: `Machine G-Code -> Machine start G-code`
 
 ![Edit printer preset -> Machine G-Code -> Machine start G-code](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/pictures/screenshots/machinestartgcode.png?raw=true)
 
-Comment out these lines with ; at the beginning of each line:
+Comment out these lines with `;` at the beginning of each line:
 
 ;G1 Z3 F600  
 ;M83  
@@ -43,4 +43,27 @@ Your sliced file now includes skirt line (thin green line) around objets.
 
 These changes to slicer allow for smooth operation. I highly recommend them!
 
-### Printer commands for automatic unloading and loading build plate at the end of a print job.
+### Printer commands for automatic build plate swap.
+
+These changes use gcode macro commands to unload build plate at the end of a print job and load new plate ready for new print job.
+
+`Edit printer preset`
+
+![Edit printer preset](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/pictures/screenshots/printersettings.png?raw=true)
+
+Then go to: `Machine G-Code -> Machine end G-code`
+
+![Edit printer preset -> Machine G-Code -> Machine start G-code](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/pictures/screenshots/machineendgcode.png?raw=true)
+
+Add these lines:
+
+M140 S0  
+M104 S0  
+PLATE_UNLOAD  
+PLATE_LOAD  
+M84
+
+Save changes to slicing profile -> Hi 0.4 Plate change
+
+> [!IMPORTANT]
+> You still need to add custom macros to each printer you want to use.
