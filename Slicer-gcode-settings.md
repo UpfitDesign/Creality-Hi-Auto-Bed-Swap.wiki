@@ -10,6 +10,8 @@ Then go to: `Machine G-Code -> Machine start G-code`
 
 ![Edit printer preset -> Machine G-Code -> Machine start G-code](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/pictures/screenshots/machinestartgcode.png?raw=true)
 
+[machine_start_gcode](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/slicer%20settings/machine_start_gcode) <- right click open in new tab
+
 Comment out these lines with `;` at the beginning of each line:
 
 ;G1 Z3 F600  
@@ -54,6 +56,8 @@ These changes use gcode macro commands to unload build plate at the end of a pri
 Then go to: `Machine G-Code -> Machine end G-code`
 
 ![Edit printer preset -> Machine G-Code -> Machine start G-code](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/pictures/screenshots/machineendgcode.png?raw=true)
+
+[`machine_end_gcode`](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/slicer%20settings/machine_end_gcode) <- right click open in new tab
 
 Add these lines:
 
