@@ -56,7 +56,7 @@ Creality build plate. Start with 3 plates. Five works great, but you may have as
 <br/><br/>
 
 
-## Extra
+## Extra items
 Creality Hi printer has it's own camera for live view. It works great on mobile app, as well as in web interface. However it has limited view and whole bed swap system cannot be seen on it. I highly recommend to install additional camera to have overall view of the whole system. System is still in development and things may go wrong. It is always better to closely monitor your printer! And never leave it running alone.
 
 > [!NOTE]
