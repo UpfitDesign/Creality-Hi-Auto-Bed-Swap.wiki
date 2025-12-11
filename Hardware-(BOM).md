@@ -24,7 +24,7 @@ The list below is what you need to buy.
   
 <img width="300" alt="M5" src="https://github.com/user-attachments/assets/efb1ed23-6aaa-420e-a7ff-5478fa3322d7" /><br/><br/>
 
-`6x M2.3x6mm or 2.6x8mm Headthin Flat Phillips crew`
+`6x M2.3x6mm or 2.6x8mm Headthin Flat Phillips crew` (Two screws per build plate)
   
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/d5f8ba86-1d49-4ccd-8f94-9cfba247cf9a" /><br/><br/>
 
@@ -52,7 +52,8 @@ Neodymium magnets.
 ### Built plate
 Creality build plate. Start with 3 plates. Five works great, but you may have as many as you want. I test it with 10 plates in queue. Works well.  
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/11518217-1f93-440e-8da4-89dad4fbf95a" /><br/><br/>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/11518217-1f93-440e-8da4-89dad4fbf95a" />
+<br/><br/>
 
 
 ## Extra
