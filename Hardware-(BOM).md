@@ -62,5 +62,5 @@ Creality Hi printer has it's own camera for live view. It works great on mobile 
 > [!NOTE]
 >I offer build packs with all hardware listed above. They are available on eBay. Just search for 
 >```
->Creality Hi Auto Bed Swap System
+>Creality Hi Auto Bed Swap
 >```
