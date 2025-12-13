@@ -77,4 +77,6 @@ It features a series of lever arms that precisely push the stack of queued build
 This design enables true batch printing by securely queuing several build plates in a vertical stack, ready for automatic sequential loading.
 All structural parts in the back assembly are cleverly connected using printed pins (no screws or metal fasteners required). This pin-based approach not only simplifies assembly but also ensures the entire mechanism can be fully 3D-printed on the Hi printer itself—making the mod highly self-replicable and accessible.
 
-
+| Picture | Description |
+| --- | --- |
+|  <img width="600" alt="" src="https://github.com/user-attachments/assets/2d0cd099-76ad-49f7-ad14-40c74d7c16f0" /> | Build plates No.: 6, 7, 8, 9<br/><br/>Parts printed:<br/>BR2, BR3, BR4, BR5<br/>BL2, BL3, BL4<br/>BM4, BM5<br/>PR1, PR2, PR3<br/>PL1, PL2, PL3<br/>12x PINs<br/><br/>Total hardware:<br/> 8x M5x20mm,<br/>2x M5x35mm,<br/>8x M5 washers,<br/>1x 205mm tubing |
