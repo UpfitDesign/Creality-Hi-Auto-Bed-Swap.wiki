@@ -31,5 +31,17 @@ No tools, screws, or permanent modifications to the printer are needed, offering
 
 | Picture | Description |
 | --- | --- |
-| <img width="600" alt="" src="https://github.com/user-attachments/assets/9a812da8-6654-4962-a9d2-006f6d3d8c7d" /> | Printed parts:<br/>FR1, FR2, FR3, FM1, PIN<br/><br/>Hardware:<br/>2x M5x20mm.<br/>2x M5x35mm | 
-| <img width="600" alt="" src="https://github.com/user-attachments/assets/708a0bea-a6a4-42e2-944d-10b500f44d4f" /> | Tap holes for M5x20mm bolts as parts may split apart when tightening bolts. Where M5x35mm bolt is acting as a pivot point drill holes with 5mm drill bit. Lever arm needs springy action to correctly engage with build plate. Do not over tighten bolts!<br/><br/> In part FR3 drill two holes with 5mm drill bit. <br/><br/> You can find part numbers within slicer in the left hand side menu.|
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/9a812da8-6654-4962-a9d2-006f6d3d8c7d" /> | Printed parts:<br/>FR1, FR2, FR3, FM1<br/><br/>Hardware:<br/>2x M5x20mm.<br/>2x M5x35mm | 
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/708a0bea-a6a4-42e2-944d-10b500f44d4f" /> | Tap holes for M5x20mm bolts as parts may split apart when tightening bolts. Where M5x35mm bolt is acting as a pivot point drill holes with 5mm drill bit. Lever arm needs springy action to correctly engage with build plate. Do not over tighten bolts!<br/><br/> You can find part numbers within 3mf file in slicer in the left hand side menu.|
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/8356ad0a-9a4a-4199-9ebd-db22debf6139" /> | In part FR3 drill two holes with 5mm drill bit. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/6d580b51-de94-4e54-80ee-ebc954361477" /> | These ends with studs needs tapping for M5x20mm bolt. Other end holes needs drilling with 5mm drill bit, so M5x35mm bolt can pass trough easily. |
+
+
+### Left arm
+
+| Picture | Description |
+| --- | --- |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/0c2f841d-5194-4d74-b5d0-459e22259100" /> | Printed parts:<br/>FL1, FL2, FL3, FM1<br/><br/>Hardware:<br/>2x M5x20mm.<br/>2x M5x35mm | 
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/1d786595-777d-4139-bf82-65ba9f94752f" /> | Tap holes for M5x20mm bolts as parts may split apart when tightening bolts. Where M5x35mm bolt is acting as a pivot point drill holes with 5mm drill bit. Lever arm needs springy action to correctly engage with build plate. Do not over tighten bolts! |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/8356ad0a-9a4a-4199-9ebd-db22debf6139" /> | In part FL3 drill two holes with 5mm drill bit. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/20a2a52e-9f9e-4990-a56f-97076f4e8543" /> | These ends with studs needs tapping for M5x20mm bolt. Other end holes needs drilling with 5mm drill bit, so M5x35mm bolt can pass trough easily. |
