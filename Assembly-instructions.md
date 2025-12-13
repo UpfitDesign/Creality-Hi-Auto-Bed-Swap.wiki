@@ -55,8 +55,26 @@ No tools, screws, or permanent modifications to the printer are needed, offering
 
 Printer front assembly is ready now. Store it away. We will come back to it later on.
 
-## Top assembly
+## Top Assembly
 
+The top assembly is a simple snap-on attachment that securely clips over the top crossbar of the printer (no bolts or permanent fixes required).  
+Its primary function is to position a lever arm directly in the path of the print head. During a plate change sequence, the X-axis moves the print head to push against this lever arm, which in turn activates the back release levers to drop on new build plate and allow build plate to load it.  
+This design cleverly leverages the existing high torque of the X-axis—already capable of driving the filament cutter for color/material changes—to perform the mechanical release action reliably.
+For safety, the snap-on mounting ensures that if anything goes wrong (e.g., excessive force or a jam), the top assembly simply pops off without causing damage to the printer or the mod.  
+The attachment reduces maximum print height by approximately 5 mm. In practice, this rarely causes issues for most prints.
+If full build height is needed for a specific job, the top assembly can be quickly removed in seconds—no tools required—and reinstalled afterward.  
 
+A dedicated reloading sequence (including plate ejection and new plate loading) will be implemented via a custom G-code macro.
+
+| Picture | Description |
+| --- | --- |
+|  <img width="600" alt="" src="https://github.com/user-attachments/assets/d1be53d7-16fe-40a8-8ebe-c532c196df13" /> | Build plates No.: 4, 5<br/><br/>Parts printed:<br/>T1, T2, T3, T4<br/><br/>Total hardware:<br/> 1x M5x20mm,<br/>2x M3x20mm,<br/>2x M5 grub screw,<br/>1x 1135mm tubing |
+
+## Back Assembly
+
+The back assembly forms the heart of this modification, housing the innovative stacking and feeding system for multiple build plates.
+It features a series of lever arms that precisely push the stack of queued build plates forward, one at a time. When the front release levers drop a finished plate, the back levers advance the next plate in the queue, allowing it to smoothly catch on the printer's build bed and lock into position for the next print.  
+This design enables true batch printing by securely queuing several build plates in a vertical stack, ready for automatic sequential loading.
+All structural parts in the back assembly are cleverly connected using printed pins (no screws or metal fasteners required). This pin-based approach not only simplifies assembly but also ensures the entire mechanism can be fully 3D-printed on the Hi printer itself—making the mod highly self-replicable and accessible.
 
 
