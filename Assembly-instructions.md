@@ -1,10 +1,3 @@
-I recorded simple video showing assembly of parts for this system. It takes about 45 minutes to put everything together.
-
-Please find link here: [Youtube video](https://youtu.be/ULCnG5hj6SM)
-
-System is installed on stock printer without any other modifications.
-All part are printed on Creality Hi printer using PLA filament.
-
 Assembly of this modification typically takes around 1 hour, depending on experience and tools available.
 To make the process straightforward, the build plates (printed parts) are clearly grouped into sub-assemblies with labeled parts and identifiers for easy recognition.  
 
@@ -17,6 +10,7 @@ The build is conveniently divided into three main stages:
 
 Building in this staged order ensures proper alignment and makes the process more manageable. Detailed step-by-step instructions, photos, and tips are provided in the Wiki.  
 Let me know if you'd like a more detailed assembly guide outline, time estimates per stage, or required tools list!  
+All part are printed on Creality Hi printer using PLA filament.
 
 ## Front Assembly
 
@@ -88,3 +82,11 @@ All structural parts in the back assembly are cleverly connected using printed p
 |  <img width="600" alt="" src="https://github.com/user-attachments/assets/2d0cd099-76ad-49f7-ad14-40c74d7c16f0" /> | Build plates No.: 6, 7, 8, 9<br/><br/>Parts printed:<br/>BR2, BR3, BR4, BR5<br/>BL2, BL3, BL4<br/>BM4, BM5<br/>PR1, PR2, PR3<br/>PL1, PL2, PL3<br/>12x PINs<br/><br/>Total hardware:<br/> 8x M5x20mm,<br/>2x M5x35mm,<br/>8x M5 washers,<br/>1x 205mm tubing |
 
 ## Build Plate Assembly
+
+## Video
+
+I recorded simple video showing assembly of parts for this system. It takes about 45 minutes to put everything together.
+
+Please find link here: [Youtube video](https://youtu.be/ULCnG5hj6SM)
+
+System is installed on stock printer without any other modifications.
