@@ -12,6 +12,8 @@ Things to do:
 - create file combiner for merging separate print files.
 - add custom gcode file with empty print, to trigger actions
 
+System is installed on stock printer without any other modifications. All part are printed on Creality Hi printer using PLA.
+
 Due to very limited version of fluidd running on Creality Hi printers `job queue` cannot auto load next print job. You can manually ad jobs to queue but only manual resume works.
 
 If you slice your file with added changes to print profile, printer will reload plate. This way you can trigger new print remotely over the cloud interface. If you can access your printer IP then bed plate changes are possible.
