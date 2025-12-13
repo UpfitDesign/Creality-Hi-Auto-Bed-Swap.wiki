@@ -20,9 +20,10 @@ Let me know if you'd like a more detailed assembly guide outline, time estimates
 
 ## Front Assembly
 
-The stand is designed to allow the entire printer to be easily placed onto (or "dropped into") the stand without requiring any permanent bolting or fasteners.  
-The printer base simply rests securely on the stand's locating features, held in place by gravity and precise alignment pins/guides. This makes setup quick and fully reversible—you can lift the printer off the stand at any time for maintenance, relocation, or storage, while still benefiting from rock-solid positioning during operation.  
-No tools, screws, or permanent modifications to the printer are needed, offering maximum flexibility and convenience.
+The front assembly features easy-to-operate levers that reliably unload the completed build plate by releasing it from the printer's magnetic bed.  
+The lever arms incorporate integrated printed coil springs, providing the necessary spring-back action entirely through 3D-printed geometry—no metal springs or additional hardware required.  
+This approach keeps the design extremely minimal, reduces the overall hardware count to a bare minimum (primarily just alignment pins and basic fasteners), and makes the mod more accessible: anyone with a printer can produce all functional parts themselves.  
+By relying on clever printed features and coils for the spring mechanism, the front assembly stays lightweight, cost-effective, and easy to assemble/replace.
 
 | Picture | Description |
 | --- | --- |
@@ -48,6 +49,10 @@ No tools, screws, or permanent modifications to the printer are needed, offering
 | <img width="600" alt="" src="https://github.com/user-attachments/assets/20a2a52e-9f9e-4990-a56f-97076f4e8543" /> | These ends with studs needs tapping for M5x20mm bolt. Other end holes needs drilling with 5mm drill bit, so M5x35mm bolt can pass trough easily. |
 
 ### Printer stand
+
+The stand is designed to allow the entire printer to be easily placed onto (or "dropped into") the stand without requiring any permanent bolting or fasteners.  
+The printer base simply rests securely on the stand's locating features, held in place by gravity and precise alignment pins/guides. This makes setup quick and fully reversible—you can lift the printer off the stand at any time for maintenance, relocation, or storage, while still benefiting from rock-solid positioning during operation.  
+No tools, screws, or permanent modifications to the printer are needed, offering maximum flexibility and convenience.
 
 | Picture | Description |
 | --- | --- |
