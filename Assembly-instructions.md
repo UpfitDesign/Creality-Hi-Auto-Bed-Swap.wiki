@@ -3,7 +3,7 @@ I recorded simple video showing assembly of parts for this system. It takes abou
 Please find link here: [Youtube video](https://youtu.be/ULCnG5hj6SM)
 
 System is installed on stock printer without any other modifications.
-All part are printed on Creality Hi printer using black PLA.
+All part are printed on Creality Hi printer using PLA filament.
 
 Assembly of this modification typically takes around 1 hour, depending on experience and tools available.
 To make the process straightforward, the build plates (printed parts) are clearly grouped into sub-assemblies with labeled parts and identifiers for easy recognition.  
