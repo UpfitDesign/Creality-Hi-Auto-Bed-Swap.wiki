@@ -45,3 +45,18 @@ No tools, screws, or permanent modifications to the printer are needed, offering
 | <img width="600" alt="" src="https://github.com/user-attachments/assets/1d786595-777d-4139-bf82-65ba9f94752f" /> | Tap holes for M5x20mm bolts as parts may split apart when tightening bolts. Where M5x35mm bolt is acting as a pivot point drill holes with 5mm drill bit. Lever arm needs springy action to correctly engage with build plate. Do not over tighten bolts! |
 | <img width="600" alt="" src="https://github.com/user-attachments/assets/8356ad0a-9a4a-4199-9ebd-db22debf6139" /> | In part FL3 drill two holes with 5mm drill bit. |
 | <img width="600" alt="" src="https://github.com/user-attachments/assets/20a2a52e-9f9e-4990-a56f-97076f4e8543" /> | These ends with studs needs tapping for M5x20mm bolt. Other end holes needs drilling with 5mm drill bit, so M5x35mm bolt can pass trough easily. |
+
+### Printer stand
+
+| Picture | Description |
+| --- | --- |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/c978099a-12c1-4a47-a508-f2a0924ffc63" /> | Printed parts:<br/>FM1, BM2, BM3, PIN<br/><br/>Hardware:<br/>none |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/09519439-1f70-4fc2-a5d1-60df1b1dd086" /> | Connect parts FM1, BM2 and BM3 together and secure with PIN. Make sure to clean pin holes from any supports. |
+
+Printer front assembly is ready now. Store it away. We will come back to it later on.
+
+## Top assembly
+
+
+
+
