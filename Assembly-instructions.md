@@ -104,7 +104,7 @@ All structural parts in the back assembly are cleverly connected using printed p
 
 | Picture | Description |
 | --- | --- |
-| <img width="600" alt="" src="https://github.com/user-attachments/assets/33a0aef4-f25b-4299-9405-53dbaacff274" /> | |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/33a0aef4-f25b-4299-9405-53dbaacff274" /> | Parts printed:<br/>BL2, BL3, BL4<br/>PL1, PL2, PL3<br/>5x PINs<br/><br/>Hardware:<br/> 4x M5x20mm,<br/>4x M5 washers |
 
 
 
@@ -126,7 +126,7 @@ This self-printable approach keeps the mod accessible and low-cost while achievi
 
 ## Video
 
-I recorded simple video showing assembly of parts for this system. It takes about 45 minutes to put everything together.
+I recorded simple video showing assembly of parts for this system. It is about 45 minutes long.
 
 Please find link here: [Youtube video](https://youtu.be/ULCnG5hj6SM)
 
