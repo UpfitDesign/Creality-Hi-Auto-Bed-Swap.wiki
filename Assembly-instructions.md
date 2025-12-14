@@ -68,7 +68,9 @@ A dedicated reloading sequence (including plate ejection and new plate loading) 
 
 | Picture | Description |
 | --- | --- |
-|  <img width="600" alt="" src="https://github.com/user-attachments/assets/d1be53d7-16fe-40a8-8ebe-c532c196df13" /> | Build plates No.: 4, 5<br/><br/>Parts printed:<br/>T1, T2, T3, T4<br/><br/>Total hardware:<br/> 1x M5x20mm,<br/>2x M3x20mm,<br/>2x M5 grub screw,<br/>1x 1135mm tubing |
+|  <img width="600" alt="" src="https://github.com/user-attachments/assets/d1be53d7-16fe-40a8-8ebe-c532c196df13" /> | Build plates No.: 4, 5<br/><br/>Parts printed:<br/>T1, T2, T3, T4<br/><br/>Total hardware:<br/> 1x M5x20mm,<br/>2x M3x20mm,<br/>2x M5 grub screw,<br/>1x 690mm tubing |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/cd77222d-2b60-4454-b0b4-ca5a1ea74458" /> |  |
+
 
 ## Back Assembly
 
@@ -80,6 +82,31 @@ All structural parts in the back assembly are cleverly connected using printed p
 | Picture | Description |
 | --- | --- |
 |  <img width="600" alt="" src="https://github.com/user-attachments/assets/2d0cd099-76ad-49f7-ad14-40c74d7c16f0" /> | Build plates No.: 6, 7, 8, 9<br/><br/>Parts printed:<br/>BR2, BR3, BR4, BR5<br/>BL2, BL3, BL4<br/>BM4, BM5<br/>PR1, PR2, PR3<br/>PL1, PL2, PL3<br/>12x PINs<br/><br/>Total hardware:<br/> 8x M5x20mm,<br/>2x M5x35mm,<br/>8x M5 washers,<br/>1x 205mm tubing |
+
+### Right Hand Assembly
+
+| Picture | Description |
+| --- | --- |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/673c339e-1454-47ad-b8ee-e6766d070302" /> | Parts printed:<br/>BR2, BR3, BR4, BR5<br/>PR1, PR2, PR3<br/>5x PINs<br/><br/>Hardware:<br/> 4x M5x20mm,<br/>2x M5x35mm,<br/>4x M5 washers,<br/>1x 205mm tubing |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/a76536de-479e-4ee7-97b8-ac818cd09faf" /> | Holes in part no. BR5 needs tapping with M5 tap. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/f39c6464-5f8b-4188-a212-edd5f5636de1" /> | Two holes in part no. BR2 needs tapping with M5 tap. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/c793cbe4-8be0-424d-b366-6863b86e456f" /> | Holes in parts no. PR2, PR3 needs drilling with 5mm drill bit. <br/>M5x20mm bolts must easily pass trough. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/bc95f361-fe8f-4c37-a063-ab0434876c06" /> | Assemble parts BR2, BR3, BR4. <br/>Once parts clipped together secure them with PINs. <br/>They should slide in fully. <br/>They can be removed, however it is a bit hard to do so. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/6b5c60b9-6447-4fa4-8aea-d5f7a88173be" /> |  |
+
+
+
+
+
+
+
+### Left Hand Assembly
+
+| Picture | Description |
+| --- | --- |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/33a0aef4-f25b-4299-9405-53dbaacff274" /> | |
+
+
 
 ## Build Plate Assembly
 
