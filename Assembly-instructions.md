@@ -83,6 +83,20 @@ All structural parts in the back assembly are cleverly connected using printed p
 
 ## Build Plate Assembly
 
+Developing a reliable build plate for this system has been a long journey—I've iterated through dozens of front bumper designs, printing and testing them extensively over the past 3 months. After hundreds of automated plate changes and real-world stress testing, this final version delivers excellent performance: consistent loading/unloading, secure bed retention during prints, and smooth release without damage.  
+The plates can be successfully printed in PLA for prototyping or lighter use. For best durability and heat resistance (especially during prolonged printing sessions), I strongly recommend using a higher-temperature material like ABS or ABS-GF (glass-fiber reinforced).  
+All plate designs are optimized to print directly on the Hi printer itself. When using ABS-GF, enable brim or add "mouse ears" at the corners to ensure strong bed adhesion and prevent warping or peeling.
+
+This self-printable approach keeps the mod accessible and low-cost while achieving professional-grade reliability.
+
+| Picture | Description |
+| --- | --- |
+|  <img width="600" alt="" src="https://github.com/user-attachments/assets/36687d31-48fe-4dae-94a2-8dece43af444" /> | Build plates No.: 10<br/><br/>Parts printed:<br/>FB1<br/><br/>Total hardware:<br/>2x M2.3x8mm,<br/>Build plate |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/ede0bacb-45f3-4a4f-8b37-b531c4c8dd83" /> | Drill two holes with 2mm drill bit. <br/>The build plate is very hard (stainless steel). For easier drilling mark holes with punch. <br/>It is not that important to keep holes exactly, error of 2mm is fine. <br/>Original holes cannot be used as bumper will deform with time and become unreliable. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/fc67a76b-186f-4a31-bde3-439c53e9ac89" /> | Use M2.3x8mm Phillips screws to secure bumper to build plate. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/ea50a668-fa2a-4a75-a4c6-b0d6c167a7fa" /> | These self tapping screws are difficult to put. I used small 2mm drill once bumper is in place, to drill out pilot hole. |
+
+
 ## Video
 
 I recorded simple video showing assembly of parts for this system. It takes about 45 minutes to put everything together.
