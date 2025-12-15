@@ -21,7 +21,7 @@ By relying on clever printed features and coils for the spring mechanism, the fr
 
 | Picture | Description |
 | --- | --- |
-|  <img width="600" alt="" src="https://github.com/user-attachments/assets/69cdc127-843b-4573-8fbd-efeebbb2b71e" /> |Build plates No.: 1, 2<br/><br/>Parts printed:<br/>FR1, FR2, FR3,<br/>FL1, FL2, FL3, <br/>FM1, BM2, BM3,<br/>PIN<br/><br/>Total hardware:<br/>4x M5x20mm,<br/>4x M5x35mm|
+|  <a href="https://github.com/user-attachments/assets/69cdc127-843b-4573-8fbd-efeebbb2b71e"><img src="https://github.com/user-attachments/assets/69cdc127-843b-4573-8fbd-efeebbb2b71e" alt="" width="600" /></a> | Build plates No.: 1, 2<br/><br/>Parts printed:<br/>FR1, FR2, FR3,<br/>FL1, FL2, FL3, <br/>FM1, BM2, BM3,<br/>PIN<br/><br/>Total hardware:<br/>4x M5x20mm,<br/>4x M5x35mm|
 
 ### Right arm
 
