@@ -119,7 +119,7 @@ This self-printable approach keeps the mod accessible and low-cost while achievi
 | Picture | Description |
 | --- | --- |
 |  <img width="600" alt="" src="https://github.com/user-attachments/assets/36687d31-48fe-4dae-94a2-8dece43af444" /> | Build plates No.: 10<br/><br/>Parts printed:<br/>FB1<br/><br/>Total hardware:<br/>2x M2.3x8mm,<br/>Build plate |
-| <img width="600" alt="" src="https://github.com/user-attachments/assets/ede0bacb-45f3-4a4f-8b37-b531c4c8dd83" /> | Drill two holes with 2mm drill bit. <br/>The build plate is very hard (stainless steel). For easier drilling mark holes with punch. <br/>It is not that important to keep holes exactly, error of 2mm is fine. <br/>Original holes cannot be used as bumper will deform with time and become unreliable. |
+| <img width="600" alt="" src="https://github.com/user-attachments/assets/ede0bacb-45f3-4a4f-8b37-b531c4c8dd83" /> | Drill two holes with 2.5mm drill bit. <br/>The build plate is very hard (stainless steel). For easier drilling mark holes with punch. <br/>It is not that important to keep holes exactly, error of 2mm is fine. <br/>Original holes cannot be used as bumper will deform with time and become unreliable. |
 | <img width="600" alt="" src="https://github.com/user-attachments/assets/fc67a76b-186f-4a31-bde3-439c53e9ac89" /> | Use M2.3x8mm Phillips screws to secure bumper to build plate. |
 | <img width="600" alt="" src="https://github.com/user-attachments/assets/ea50a668-fa2a-4a75-a4c6-b0d6c167a7fa" /> | These self tapping screws are difficult to put. I used small 2mm drill once bumper is in place, to drill out pilot hole. |
 
