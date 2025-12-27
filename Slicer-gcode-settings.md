@@ -14,6 +14,7 @@ Then go to: `Machine G-Code -> Machine start G-code`
 
 Comment out these lines with `;` at the beginning of each line:
 
+```
 ;G1 Z3 F600  
 ;M83  
 ;G1 Y150 F12000  
@@ -23,6 +24,7 @@ Comment out these lines with `;` at the beginning of each line:
 ;G1 E0.8 F300  
 ;G1 X0 Y0 E9 F{filament_max_volumetric_speed[initial_extruder]/0.3*60}  
 ;G1 X150 Y0 E9 F{filament_max_volumetric_speed[initial_extruder]/0.3*60}
+```
 
 Save preset with new name -> Hi 0.4 Plate change
 
@@ -60,13 +62,13 @@ Then go to: `Machine G-Code -> Machine end G-code`
 [`machine_end_gcode`](https://github.com/UpfitDesign/Creality-Hi-Auto-Bed-Swap/blob/main/slicer%20settings/machine_end_gcode) <- right click open in new tab
 
 Add these lines:
-
+```
 M140 S0  
 M104 S0  
 PLATE_UNLOAD  
 PLATE_LOAD  
 M84
-
+```
 Save changes to slicing profile -> Hi 0.4 Plate change
 
 > [!IMPORTANT]
