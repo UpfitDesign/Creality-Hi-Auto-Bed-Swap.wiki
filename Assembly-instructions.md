@@ -106,6 +106,15 @@ All structural parts in the back assembly are cleverly connected using printed p
 | --- | --- |
 | <img width="600" alt="" src="https://github.com/user-attachments/assets/33a0aef4-f25b-4299-9405-53dbaacff274" /> | Parts printed:<br/>BL2, BL3, BL4<br/>PL1, PL2, PL3<br/>5x PINs<br/><br/>Hardware:<br/> 4x M5x20mm,<br/>4x M5 washers |
 
+### Bottom gear slider
+
+| Picture | Description |
+| --- | --- |
+| <img width="600" alt="image" src="https://github.com/user-attachments/assets/f59807de-3268-4123-969a-cf47c94e761c" /> | Parts printed: <br/>BM6, 2x PINs<br/><br/>Hardware:<br/> 2x M5x30mm,<br/>2x M5 washers |
+| <img width="600" alt="image" src="https://github.com/user-attachments/assets/ecb832cc-a777-4420-b89c-687335c5c09e" /> | |
+
+
+
 
 
 ## Build Plate Assembly
