@@ -111,7 +111,7 @@ All structural parts in the back assembly are cleverly connected using printed p
 | Picture | Description |
 | --- | --- |
 | <img width="600" alt="image" src="https://github.com/user-attachments/assets/f59807de-3268-4123-969a-cf47c94e761c" /> | Parts printed: <br/>BM6, 2x PINs<br/><br/>Hardware:<br/> 2x M5x30mm,<br/>2x M5 washers |
-| <img width="600" alt="image" src="https://github.com/user-attachments/assets/ecb832cc-a777-4420-b89c-687335c5c09e" /> | |
+| <img width="600" alt="image" src="https://github.com/user-attachments/assets/ecb832cc-a777-4420-b89c-687335c5c09e" /> | This BM6 part has been added as slide for gears to help with correct engagement. Make note that previous steps are showing old way of assembly.|
 
 
 
